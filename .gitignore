@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.pptx
+*:Zone.Identifier
+.DS_Store
